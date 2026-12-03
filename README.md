@@ -11,12 +11,6 @@
 
 **Jason Li** · AI & Data Architect | Senior Data Scientist · 📍 Hong Kong
 
-*10+ years turning enterprise data into production AI —
-now building the agents that build the software.*
-
-🏆 Best Paper Award, NCTA 2024 · 🥇 Gold Medal, Geneva Inventions Exhibition
-🎓 NVIDIA DLI Certified Instructor · 🖥️ Presented in USA, Europe, Australia
-
 </div>
 
 ---
