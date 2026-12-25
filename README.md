@@ -9,7 +9,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=githubpages&logoColor=58a6ff)](https://jasonli0226.github.io/jason-li-portfolio-app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=79c0ff)](https://www.linkedin.com/in/jason-li-1b5a9a27a)
 [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=d2a8ff)](mailto:jasonli772016@gmail.com)
-[![Clawix Stars](https://img.shields.io/github/stars/ClawixAI/clawix?style=for-the-badge&label=Clawix&color=238636&labelColor=0d1117)](https://github.com/ClawixAI/clawix)
 
 </div>
 
