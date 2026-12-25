@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 284" width="880" height="284" role="img" aria-label="Jason Li — AI and Data Systems terminal banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#131126"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#30363d" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#bc8cff" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="55%" stop-color="#79c0ff"/>
+      <stop offset="100%" stop-color="#d2a8ff"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8b949e" opacity="0.12"/>
+    </pattern>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#58a6ff" opacity="0.8"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#bc8cff" opacity="0.8"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3fb950" opacity="0.8"/>
+    </marker>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -24; }
+    }
+    .cursor { animation: blink 1.1s step-end infinite; }
+    .live-dot { animation: pulse 2.2s ease-in-out infinite; }
+    .flow { stroke-dasharray: 4 4; animation: dashFlow 1.8s linear infinite; }
+  </style>
+
+  <!-- Main terminal frame -->
+  <rect x="4" y="4" width="872" height="276" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  <rect x="5" y="40" width="870" height="239" rx="13" fill="url(#dotGrid)"/>
+
+  <!-- Top bar -->
+  <path d="M 5 18 Q 5 5 18 5 L 862 5 Q 875 5 875 18 L 875 40 L 5 40 Z" fill="#161b22"/>
+  <line x1="5" y1="40" x2="875" y2="40" stroke="#30363d" stroke-width="1"/>
+
+  <!-- Window controls -->
+  <circle cx="26" cy="22.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="46" cy="22.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="66" cy="22.5" r="5.5" fill="#27c93f"/>
+
+  <!-- Terminal title -->
+  <text x="440" y="26.5" text-anchor="middle" fill="#8b949e" font-size="12" class="mono">jasonli0226@hong-kong: ~/harnesses</text>
+
+  <!-- Status pill -->
+  <rect x="742" y="11.5" width="116" height="22" rx="11" fill="#12261e" stroke="#238636" stroke-width="1"/>
+  <circle cx="757" cy="22.5" r="3.5" fill="#3fb950" class="live-dot"/>
+  <text x="767" y="26" fill="#3fb950" font-size="10.5" font-weight="600" class="mono">ONLINE · HKT</text>
+
+  <!-- Left column: terminal content -->
+  <text x="32" y="72" font-size="13" class="mono">
+    <tspan fill="#58a6ff">$</tspan>
+    <tspan fill="#e6edf3"> whoami</tspan>
+  </text>
+
+  <text x="32" y="114" font-size="36" font-weight="800" letter-spacing="1.5" fill="url(#nameGrad)" class="sans">JASON LI</text>
+  <text x="230" y="112" font-size="15" font-weight="500" fill="#8b949e" class="mono">// AI &amp; Data Systems</text>
+
+  <text x="32" y="148" font-size="13" class="mono">
+    <tspan fill="#58a6ff">$</tspan>
+    <tspan fill="#e6edf3"> cat ~/.mission</tspan>
+  </text>
+  <text x="32" y="170" font-size="13.5" fill="#c9d1d9" class="mono">Building agent harnesses that build agent harnesses</text>
+  <text x="32" y="190" font-size="13" fill="#8b949e" class="mono">(so weaker models stop hallucinating in prod).</text>
+
+  <!-- Stack pills -->
+  <g font-size="11.5" font-weight="600" class="mono">
+    <rect x="32" y="210" width="64" height="24" rx="6" fill="#172538" stroke="#3572A5" stroke-width="1"/>
+    <text x="64" y="226" text-anchor="middle" fill="#79c0ff">Python</text>
+
+    <rect x="104" y="210" width="90" height="24" rx="6" fill="#16243a" stroke="#3178C6" stroke-width="1"/>
+    <text x="149" y="226" text-anchor="middle" fill="#79c0ff">TypeScript</text>
+
+    <rect x="202" y="210" width="38" height="24" rx="6" fill="#112832" stroke="#00ADD8" stroke-width="1"/>
+    <text x="221" y="226" text-anchor="middle" fill="#56d4dd">Go</text>
+
+    <rect x="248" y="210" width="50" height="24" rx="6" fill="#2b1e19" stroke="#DEA584" stroke-width="1"/>
+    <text x="273" y="226" text-anchor="middle" fill="#f0b695">Rust</text>
+
+    <rect x="306" y="210" width="44" height="24" rx="6" fill="#2a2214" stroke="#d29922" stroke-width="1"/>
+    <text x="328" y="226" text-anchor="middle" fill="#e3b341">SQL</text>
+
+    <rect x="358" y="210" width="64" height="24" rx="6" fill="#14263a" stroke="#2496ED" stroke-width="1"/>
+    <text x="390" y="226" text-anchor="middle" fill="#79c0ff">Docker</text>
+
+    <rect x="430" y="210" width="44" height="24" rx="6" fill="#2b2013" stroke="#FF9900" stroke-width="1"/>
+    <text x="452" y="226" text-anchor="middle" fill="#ffa657">AWS</text>
+
+    <rect x="482" y="210" width="44" height="24" rx="6" fill="#231934" stroke="#a371f7" stroke-width="1"/>
+    <text x="504" y="226" text-anchor="middle" fill="#d2a8ff">MCP</text>
+  </g>
+
+  <!-- Bottom prompt + blinking cursor -->
+  <text x="32" y="261" font-size="13" class="mono">
+    <tspan fill="#58a6ff">$</tspan>
+    <tspan fill="#8b949e"> jas run --verify</tspan>
+  </text>
+  <rect x="178" y="249" width="8" height="14" rx="1.5" fill="#58a6ff" class="cursor"/>
+
+  <!-- Right column: self-improving harness loop diagram -->
+  <rect x="640" y="62" width="212" height="196" rx="12" fill="#0b0f16" fill-opacity="0.72" stroke="#30363d" stroke-width="1"/>
+  <text x="746" y="84" text-anchor="middle" fill="#6e7681" font-size="10.5" letter-spacing="0.8" class="mono">AUTO-HARNESS LOOP</text>
+
+  <!-- Node 1: agent -->
+  <rect x="694" y="98" width="104" height="30" rx="8" fill="#132238" stroke="#58a6ff" stroke-width="1.2"/>
+  <text x="746" y="117" text-anchor="middle" fill="#79c0ff" font-size="12" font-weight="600" class="mono">agent</text>
+
+  <!-- Node 2: skill -->
+  <rect x="656" y="182" width="76" height="30" rx="8" fill="#221936" stroke="#bc8cff" stroke-width="1.2"/>
+  <text x="694" y="201" text-anchor="middle" fill="#d2a8ff" font-size="12" font-weight="600" class="mono">skill</text>
+
+  <!-- Node 3: evals -->
+  <rect x="760" y="182" width="76" height="30" rx="8" fill="#12261e" stroke="#3fb950" stroke-width="1.2"/>
+  <text x="798" y="201" text-anchor="middle" fill="#56d364" font-size="12" font-weight="600" class="mono">evals</text>
+
+  <!-- Cycle connectors -->
+  <path d="M 716 128 Q 690 148 694 176" fill="none" stroke="#58a6ff" stroke-width="1.5" class="flow" marker-end="url(#arrowBlue)"/>
+  <path d="M 732 197 L 754 197" fill="none" stroke="#bc8cff" stroke-width="1.5" class="flow" marker-end="url(#arrowPurple)"/>
+  <path d="M 798 182 Q 802 148 776 132" fill="none" stroke="#3fb950" stroke-width="1.5" class="flow" marker-end="url(#arrowGreen)"/>
+
+  <text x="746" y="241" text-anchor="middle" fill="#8b949e" font-size="10.5" class="mono">bwrap · hidden tests · CI</text>
+</svg>
