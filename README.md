@@ -23,7 +23,7 @@
       Self-hosted multi-agent orchestration with isolated containers, RBAC, token governance, and immutable audit logs — because giving an agent root and an uncapped API key is a career-limiting move.
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/jasonli0226/jas-agent">⚡ jas-agent</a></strong> &nbsp;<code>Go</code><br />
+      <strong><a href="https://github.com/jasonli0226/jas-agent">⚡ jas-agent</a></strong> &nbsp;<code>Go</code> &nbsp;· <a href="https://jasonli0226.github.io/jas-agent/">Docs</a><br />
       A tiny, fast coding-agent harness: inline chat when I'm driving; <code>jas run</code> with stable exit codes and JSONL receipts when CI or another agent takes the wheel.
     </td>
   </tr>
